@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "planets": [
+    {
+      "id": "sun",
+      "name": "Sun",
+      "arabicName": "الشمس",
+      "description": "نجم في مركز المجموعة الشمسية يمد الكواكب بالضوء والحرارة.",
+      "diameterKm": 1392700,
+      "distanceMillionKm": 0,
+      "orbitDays": 0,
+      "imageUrl": "",
+      "audioUrl": "https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=ar&q=%D9%86%D8%AC%D9%85%20%D9%81%D9%8A%20%D9%85%D8%B1%D9%83%D8%B2%20%D8%A7%D9%84%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9%20%D8%A7%D9%84%D8%B4%D9%85%D8%B3%D9%8A%D8%A9%20%D9%8A%D9%85%D8%AF%20%D8%A7%D9%84%D9%83%D9%88%D8%A7%D9%83%D8%A8%20%D8%A8%D8%A7%D9%84%D8%B6%D9%88%D8%A1%20%D9%88%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D8%B1%D8%A9."
+    },
+    {
+      "id": "mercury",
+      "name": "Mercury",
+      "arabicName": "عطارد",
+      "description": "أقرب الكواكب إلى الشمس وأصغرها. سطحه صخري مليء بالفوهات.",
+      "diameterKm": 4879,
+      "distanceMillionKm": 57.9,
+      "orbitDays": 87.97,
+      "imageUrl": "https://space.jpl.nasa.gov/tmaps/pix/mer0muu2.jpg",
+      "audioUrl": "https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=ar&q=%D8%A3%D9%82%D8%B1%D8%A8%20%D8%A7%D9%84%D9%83%D9%88%D8%A7%D9%83%D8%A8%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D8%B4%D9%85%D8%B3%20%D9%88%D8%A3%D8%B5%D8%BA%D8%B1%D9%87%D8%A7.%20%D8%B3%D8%B7%D8%AD%D9%87%20%D8%B5%D8%AE%D8%B1%D9%8A%20%D9%85%D9%84%D9%8A%D8%A1%20%D8%A8%D8%A7%D9%84%D9%81%D9%88%D9%87%D8%A7%D8%AA."
+    },
+    {
+      "id": "venus",
+      "name": "Venus",
+      "arabicName": "الزهرة",
+      "description": "كوكب صخري تغطيه سحب كثيفة. يحتبس غلافه الجوي الحرارة بشدة.",
+      "diameterKm": 12104,
+      "distanceMillionKm": 108.2,
+      "orbitDays": 224.7,
+      "imageUrl": "https://space.jpl.nasa.gov/tmaps/pix/ven0aaa2.jpg",
+      "audioUrl": "https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=ar&q=%D9%83%D9%88%D9%83%D8%A8%20%D8%B5%D8%AE%D8%B1%D9%8A%20%D8%AA%D8%BA%D8%B7%D9%8A%D9%87%20%D8%B3%D8%AD%D8%A8%20%D9%83%D8%AB%D9%8A%D9%81%D8%A9.%20%D9%8A%D8%AD%D8%AA%D8%A8%D8%B3%20%D8%BA%D9%84%D8%A7%D9%81%D9%87%20%D8%A7%D9%84%D8%AC%D9%88%D9%8A%20%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D8%B1%D8%A9%20%D8%A8%D8%B4%D8%AF%D8%A9."
+    },
+    {
+      "id": "earth",
+      "name": "Earth",
+      "arabicName": "الأرض",
+      "description": "كوكبنا الأزرق، تغطي المحيطات معظم سطحه. وهو العالم الوحيد المعروف بوجود حياة عليه.",
+      "diameterKm": 12756,
+      "distanceMillionKm": 149.6,
+      "orbitDays": 365.26,
+      "imageUrl": "https://space.jpl.nasa.gov/tmaps/pix/ear0xuu2.jpg",
+      "audioUrl": "https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=ar&q=%D9%83%D9%88%D9%83%D8%A8%D9%86%D8%A7%20%D8%A7%D9%84%D8%A3%D8%B2%D8%B1%D9%82%D8%8C%20%D8%AA%D8%BA%D8%B7%D9%8A%20%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B7%D8%A7%D8%AA%20%D9%85%D8%B9%D8%B8%D9%85%20%D8%B3%D8%B7%D8%AD%D9%87.%20%D9%88%D9%87%D9%88%20%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%20%D8%A7%D9%84%D9%88%D8%AD%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D9%88%D9%81%20%D8%A8%D9%88%D8%AC%D9%88%D8%AF%20%D8%AD%D9%8A%D8%A7%D8%A9%20%D8%B9%D9%84%D9%8A%D9%87."
+    },
+    {
+      "id": "mars",
+      "name": "Mars",
+      "arabicName": "المريخ",
+      "description": "كوكب أحمر بسبب أكاسيد الحديد في تربته. يضم براكين وأودية هائلة.",
+      "diameterKm": 6792,
+      "distanceMillionKm": 227.9,
+      "orbitDays": 686.98,
+      "imageUrl": "https://space.jpl.nasa.gov/tmaps/pix/mar0kuu2.jpg",
+      "audioUrl": "https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=ar&q=%D9%83%D9%88%D9%83%D8%A8%20%D8%A3%D8%AD%D9%85%D8%B1%20%D8%A8%D8%B3%D8%A8%D8%A8%20%D8%A3%D9%83%D8%A7%D8%B3%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AF%20%D9%81%D9%8A%20%D8%AA%D8%B1%D8%A8%D8%AA%D9%87.%20%D9%8A%D8%B6%D9%85%20%D8%A8%D8%B1%D8%A7%D9%83%D9%8A%D9%86%20%D9%88%D8%A3%D9%88%D8%AF%D9%8A%D8%A9%20%D9%87%D8%A7%D8%A6%D9%84%D8%A9."
+    },
+    {
+      "id": "jupiter",
+      "name": "Jupiter",
+      "arabicName": "المشتري",
+      "description": "أكبر كواكب المجموعة الشمسية. تشتهر أجواؤه بالعاصفة المسماة البقعة الحمراء العظيمة.",
+      "diameterKm": 142984,
+      "distanceMillionKm": 778.3,
+      "orbitDays": 4332.59,
+      "imageUrl": "https://space.jpl.nasa.gov/tmaps/pix/jup0vss1.jpg",
+      "audioUrl": "https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=ar&q=%D8%A3%D9%83%D8%A8%D8%B1%20%D9%83%D9%88%D8%A7%D9%83%D8%A8%20%D8%A7%D9%84%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9%20%D8%A7%D9%84%D8%B4%D9%85%D8%B3%D9%8A%D8%A9.%20%D8%AA%D8%B4%D8%AA%D9%87%D8%B1%20%D8%A3%D8%AC%D9%88%D8%A7%D8%A4%D9%87%20%D8%A8%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%81%D8%A9%20%D8%A7%D9%84%D9%85%D8%B3%D9%85%D8%A7%D8%A9%20%D8%A7%D9%84%D8%A8%D9%82%D8%B9%D8%A9%20%D8%A7%D9%84%D8%AD%D9%85%D8%B1%D8%A7%D8%A1%20%D8%A7%D9%84%D8%B9%D8%B8%D9%8A%D9%85%D8%A9."
+    },
+    {
+      "id": "saturn",
+      "name": "Saturn",
+      "arabicName": "زحل",
+      "description": "عملاق غازي تحيط به حلقات واسعة من الجليد والصخور.",
+      "diameterKm": 120536,
+      "distanceMillionKm": 1426.7,
+      "orbitDays": 10759.22,
+      "imageUrl": "https://space.jpl.nasa.gov/tmaps/pix/sat0fds1.jpg",
+      "audioUrl": "https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=ar&q=%D8%B9%D9%85%D9%84%D8%A7%D9%82%20%D8%BA%D8%A7%D8%B2%D9%8A%20%D8%AA%D8%AD%D9%8A%D8%B7%20%D8%A8%D9%87%20%D8%AD%D9%84%D9%82%D8%A7%D8%AA%20%D9%88%D8%A7%D8%B3%D8%B9%D8%A9%20%D9%85%D9%86%20%D8%A7%D9%84%D8%AC%D9%84%D9%8A%D8%AF%20%D9%88%D8%A7%D9%84%D8%B5%D8%AE%D9%88%D8%B1."
+    },
+    {
+      "id": "uranus",
+      "name": "Uranus",
+      "arabicName": "أورانوس",
+      "description": "عملاق جليدي أزرق مخضر. يميل محور دورانه حتى يبدو كأنه يدور على جانبه.",
+      "diameterKm": 51118,
+      "distanceMillionKm": 2870.7,
+      "orbitDays": 30688.5,
+      "imageUrl": "https://space.jpl.nasa.gov/tmaps/pix/ura0fss1.jpg",
+      "audioUrl": "https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=ar&q=%D8%B9%D9%85%D9%84%D8%A7%D9%82%20%D8%AC%D9%84%D9%8A%D8%AF%D9%8A%20%D8%A3%D8%B2%D8%B1%D9%82%20%D9%85%D8%AE%D8%B6%D8%B1.%20%D9%8A%D9%85%D9%8A%D9%84%20%D9%85%D8%AD%D9%88%D8%B1%20%D8%AF%D9%88%D8%B1%D8%A7%D9%86%D9%87%20%D8%AD%D8%AA%D9%89%20%D9%8A%D8%A8%D8%AF%D9%88%20%D9%83%D8%A3%D9%86%D9%87%20%D9%8A%D8%AF%D9%88%D8%B1%20%D8%B9%D9%84%D9%89%20%D8%AC%D8%A7%D9%86%D8%A8%D9%87."
+    },
+    {
+      "id": "neptune",
+      "name": "Neptune",
+      "arabicName": "نبتون",
+      "description": "أبعد الكواكب الثمانية عن الشمس. يتميز برياح شديدة السرعة وغلاف جوي غني بالميثان.",
+      "diameterKm": 49528,
+      "distanceMillionKm": 4498.4,
+      "orbitDays": 60182,
+      "imageUrl": "https://space.jpl.nasa.gov/tmaps/pix/nep0fds1.jpg",
+      "audioUrl": "https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=ar&q=%D8%A3%D8%A8%D8%B9%D8%AF%20%D8%A7%D9%84%D9%83%D9%88%D8%A7%D9%83%D8%A8%20%D8%A7%D9%84%D8%AB%D9%85%D8%A7%D9%86%D9%8A%D8%A9%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%B4%D9%85%D8%B3.%20%D9%8A%D8%AA%D9%85%D9%8A%D8%B2%20%D8%A8%D8%B1%D9%8A%D8%A7%D8%AD%20%D8%B4%D8%AF%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B3%D8%B1%D8%B9%D8%A9%20%D9%88%D8%BA%D9%84%D8%A7%D9%81%20%D8%AC%D9%88%D9%8A%20%D8%BA%D9%86%D9%8A%20%D8%A8%D8%A7%D9%84%D9%85%D9%8A%D8%AB%D8%A7%D9%86."
+    }
+  ]
+}
